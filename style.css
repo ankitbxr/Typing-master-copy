@@ -1,0 +1,250 @@
+*{
+  margin:0px;
+  padding: 0px;
+  background-color: rgb(172, 172, 172);
+}
+
+.wps{
+  color:rgb(255, 255, 255);
+  background-color: rgb(143, 173, 197);
+  margin-top: 20%;
+  margin-left: 10%;
+  width:100px;
+}
+.acuracy{
+  color:rgb(255, 253, 253);
+  background-color: rgb(143, 173, 197);
+  margin-top: 5%;
+  margin-left: 10%;
+  width:100px;
+  font-size: 10px;
+  
+}
+
+.timer{
+  background-color: rgb(143, 173, 197);
+  display:flex;
+  margin-left: 10px;
+  margin-top: 20%;
+}
+
+.label{
+  background-color: rgb(244, 185, 126);
+  width: 15px;
+  height: 50px;
+  margin-left: 3px;
+  border:2px solid black;
+
+}
+
+
+
+
+span{
+  background-color: white;
+  color:rgb(0, 0, 0);
+  font-weight: 10;
+}
+
+
+#main{
+    height: 98vh;
+    width: 85vw;
+    background-color: rgb(249, 248, 248);
+    position:absolute;
+    display: flex;
+    flex-direction: row;
+    left: 4.2rem;
+    right: 5.7rem;
+    border:2px solid rgb(240, 242, 242);
+    border-radius: 1%;
+}
+
+
+
+
+.active{
+  border-bottom: 2px solid black;
+}
+
+#play{
+    color:blue;
+}
+
+.progress {
+  height: 98vh;
+  flex: 1;
+  background-color: rgb(143, 173, 197);
+
+}
+
+#btn-Next{
+  background-color: rgb(74, 74, 254);
+  color:white;
+  font-size: smaller;
+  width:70%;
+  height: 7%;
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 120px;
+  margin-left: 20px;
+  border-radius: 4px;
+ 
+}
+
+#btn-Next:active{
+    background-color: rgb(41, 41, 141);
+}
+
+
+#btn-Cancle{
+  color:white;
+  font-size: smaller;
+  width:70%;
+  height: 7%;
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 8px;
+  margin-left: 20px;
+  border-radius: 4px;
+}
+
+
+#sec-main{
+    height: 98vh;
+    width: 68vw;
+    display: block;
+
+}
+
+
+.display{
+  background-color: rgb(234, 231, 231);
+  border-top-left-radius: 2px;
+  border-top-right-radius: 2px;
+  height:50%;
+  width:100%;
+  display:flex;
+  flex-direction: column;
+}
+
+.dis{
+  background-color: rgb(248, 248, 248);
+  padding-left:2rem;
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+  height: 10rem;
+  white-space: pre-wrap;
+  font-size: 22px;
+  border-bottom:2px solid black;
+  outline: none;
+  font-family: 'Inter', sans-serif;
+  font-weight: bolder;
+
+}
+
+
+
+
+
+.type-area{
+  background-color:white;
+  height:50%;
+  width:100%;
+  display: flex;
+  justify-content: center;
+}
+
+.keyboard{
+  position: relative;
+  top:5%;
+  left:0%;
+  height:90%;
+  width: 95%;
+  opacity: 1;
+
+
+  background-color: rgb(242, 239, 239);
+  border-top: 5px;
+  border-bottom: 5px;
+  display:flex;
+  flex-direction: column;
+  flex-wrap:nowrap;
+}
+
+
+.row0,.row1,.row2,.row3,.row4{
+  background-color: rgb(235, 232, 232);
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+}
+
+
+.key{
+  color:white;
+  background-color:#6BD2FB;
+  border-radius: 2px;
+  outline: none;
+  border:none;
+  margin: 2px;
+  flex:1;
+ 
+}
+
+#Tab,#Backslash,#Fn{
+  flex:1.5;
+}
+
+#CapsLock,#Backspace{
+    flex:2;
+}
+
+#Enter,#ShiftLeft{
+  flex:2.5;
+}
+
+
+#ShiftRight{
+    flex:3.0;
+}
+#Space{
+  flex:9.5;
+}
+
+#ControlLeft,#MetaLeft,#AltLeft,#AltRight,#ContextMenu,#ControlRight{
+  flex:1.8;
+}
+
+
+#Tab,#CapsLock{
+  font-size: 1px;
+}
+
+
+
+
+/*==========================[ set color]  ===================================================================================== */
+#Backquote,#Digit1,#Tab,#KeyQ,#CapsLock,#KeyA,#ShiftLeft,#KeyZ,#ControlLeft,#MetaLeft,#AltLeft{
+  background-color:#0cb130;
+}
+
+#Digit3,#KeyE,#KeyD,#KeyC{
+  background-color: #d6a62d;
+}
+#Digit4,#Digit5,#KeyR,#KeyT,#KeyF,#KeyG,#KeyV,#KeyB{
+  background-color: #6479F5;
+}
+#Digit6,#Digit7,#KeyY,#KeyU,#KeyH,#KeyJ,#KeyN,#KeyM{
+  background-color: #FC76F6;
+}
+
+#Digit8,#KeyI,#KeyK,#Comma{
+  background-color: #FF1B38;
+}
+
+#Digit9,#KeyO,#KeyL,#Period,#AltRight{
+  background-color:#afde2c;
+}
